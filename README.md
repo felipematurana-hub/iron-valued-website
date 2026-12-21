@@ -1,12 +1,8 @@
-<div align="center">
-
 # Iron Value Team
 
 ### Some peeps driven insane
 
 **Independent game developers located in Chile**
-
-</div>
 
 ## About us
 
@@ -33,8 +29,5 @@ A 2D platformer inspired in the 90s.
 
 - [WhatsApp Channel](https://whatsapp.com/channel/0029VbE0Wlv1iUxcexGcwK31)
 - [WhatsApp Channel (Spanish)](https://whatsapp.com/channel/0029VbA12ha5K3zPi17qeS3Y)
-<div align="center">
 
 **Made with caffeine, ambition and ferrous strength**
-
-</div>
