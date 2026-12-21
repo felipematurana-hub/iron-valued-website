@@ -14,10 +14,8 @@ Iron Value Team is an indie game development crew building games that are made t
 
 We value:
 
-- Original ideas over safe conventions
-- Small, focused teams and honest collaboration
-- Iteration, playtesting, and learning in public
-- Craft, atmosphere, and games that leave a mark
+- Fresh ideas that have potential to be fun.
+- Iron.
 
 ## What we're building
 
